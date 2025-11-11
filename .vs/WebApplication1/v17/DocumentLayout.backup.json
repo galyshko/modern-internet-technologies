@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA09613-9EC1-452B-95F7-066014C7DB67}|WebApplicationData\\WebApplicationData.csproj|c:\\users\\lenovo legion 5\\source\\repos\\webapplication1\\webapplicationdata\\migrations\\webapplicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA09613-9EC1-452B-95F7-066014C7DB67}|WebApplicationData\\WebApplicationData.csproj|solutionrelative:webapplicationdata\\migrations\\webapplicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA09613-9EC1-452B-95F7-066014C7DB67}|WebApplicationData\\WebApplicationData.csproj|c:\\users\\lenovo legion 5\\source\\repos\\webapplication1\\webapplicationdata\\migrations\\20251111214548_migr.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA09613-9EC1-452B-95F7-066014C7DB67}|WebApplicationData\\WebApplicationData.csproj|solutionrelative:webapplicationdata\\migrations\\20251111214548_migr.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA09613-9EC1-452B-95F7-066014C7DB67}|WebApplicationData\\WebApplicationData.csproj|c:\\users\\lenovo legion 5\\source\\repos\\webapplication1\\webapplicationdata\\migrations\\20251111214548_migr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA09613-9EC1-452B-95F7-066014C7DB67}|WebApplicationData\\WebApplicationData.csproj|solutionrelative:webapplicationdata\\migrations\\20251111214548_migr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA09613-9EC1-452B-95F7-066014C7DB67}|WebApplicationData\\WebApplicationData.csproj|c:\\users\\lenovo legion 5\\source\\repos\\webapplication1\\webapplicationdata\\data\\webapplicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA09613-9EC1-452B-95F7-066014C7DB67}|WebApplicationData\\WebApplicationData.csproj|solutionrelative:webapplicationdata\\data\\webapplicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA37918E-C0E3-44FC-A55E-15CD871FC11F}|WebApplication1\\WebApplication1.csproj|c:\\users\\lenovo legion 5\\source\\repos\\webapplication1\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA37918E-C0E3-44FC-A55E-15CD871FC11F}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA37918E-C0E3-44FC-A55E-15CD871FC11F}|WebApplication1\\WebApplication1.csproj|c:\\users\\lenovo legion 5\\source\\repos\\webapplication1\\webapplication1\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CA37918E-C0E3-44FC-A55E-15CD871FC11F}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA09613-9EC1-452B-95F7-066014C7DB67}|WebApplicationData\\WebApplicationData.csproj|c:\\users\\lenovo legion 5\\source\\repos\\webapplication1\\webapplicationdata\\data\\webapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA09613-9EC1-452B-95F7-066014C7DB67}|WebApplicationData\\WebApplicationData.csproj|solutionrelative:webapplicationdata\\data\\webapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA09613-9EC1-452B-95F7-066014C7DB67}|WebApplicationData\\WebApplicationData.csproj|c:\\users\\lenovo legion 5\\source\\repos\\webapplication1\\webapplicationdata\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA09613-9EC1-452B-95F7-066014C7DB67}|WebApplicationData\\WebApplicationData.csproj|solutionrelative:webapplicationdata\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA37918E-C0E3-44FC-A55E-15CD871FC11F}|WebApplication1\\WebApplication1.csproj|c:\\users\\lenovo legion 5\\source\\repos\\webapplication1\\webapplication1\\webapplication1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CA37918E-C0E3-44FC-A55E-15CD871FC11F}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\webapplication1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:797856261:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplicationData\\Migrations\\WebApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "WebApplicationData\\Migrations\\WebApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplicationData\\Migrations\\WebApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "WebApplicationData\\Migrations\\WebApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwBsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T21:46:26.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20251111214548_migr.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplicationData\\Migrations\\20251111214548_migr.Designer.cs",
+              "RelativeDocumentMoniker": "WebApplicationData\\Migrations\\20251111214548_migr.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplicationData\\Migrations\\20251111214548_migr.Designer.cs",
+              "RelativeToolTip": "WebApplicationData\\Migrations\\20251111214548_migr.Designer.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T21:46:10.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20251111214548_migr.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplicationData\\Migrations\\20251111214548_migr.cs",
+              "RelativeDocumentMoniker": "WebApplicationData\\Migrations\\20251111214548_migr.cs",
+              "ToolTip": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplicationData\\Migrations\\20251111214548_migr.cs",
+              "RelativeToolTip": "WebApplicationData\\Migrations\\20251111214548_migr.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T21:45:48.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplication1\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "WebApplication1\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplication1\\appsettings.Development.json",
+              "RelativeToolTip": "WebApplication1\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-11T21:31:47.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "WebApplication1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T21:22:50.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WebApplication1",
+              "DocumentMoniker": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplication1\\WebApplication1.csproj",
+              "RelativeDocumentMoniker": "WebApplication1\\WebApplication1.csproj",
+              "ToolTip": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplication1\\WebApplication1.csproj",
+              "RelativeToolTip": "WebApplication1\\WebApplication1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-11T21:08:43.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplicationData\\Data\\WebApplicationUser.cs",
+              "RelativeDocumentMoniker": "WebApplicationData\\Data\\WebApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplicationData\\Data\\WebApplicationUser.cs",
+              "RelativeToolTip": "WebApplicationData\\Data\\WebApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T20:59:07.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WebApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplicationData\\Data\\WebApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplicationData\\Data\\WebApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplicationData\\Data\\WebApplicationDbContext.cs",
+              "RelativeToolTip": "WebApplicationData\\Data\\WebApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T20:58:39.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplicationData\\Class1.cs",
+              "RelativeDocumentMoniker": "WebApplicationData\\Class1.cs",
+              "ToolTip": "C:\\Users\\Lenovo Legion 5\\source\\repos\\WebApplication1\\WebApplicationData\\Class1.cs",
+              "RelativeToolTip": "WebApplicationData\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T20:57:54.996Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

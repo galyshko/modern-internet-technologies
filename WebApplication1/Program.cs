@@ -1,0 +1,145 @@
+using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
+using System.Security.Claims;
+using System.Threading.RateLimiting;
+using WebApplication1.Conf;
+using WebApplicationData.Data;
+using WebApplicationData.Interfaces;
+using WebApplicationData.Repositories;
+var builder = WebApplication.CreateBuilder(args);
+
+
+builder.Configuration.Sources.Clear();
+
+builder.Configuration
+    .AddJsonFile("sharedsettings.json", optional: true, reloadOnChange: true);
+
+builder.Configuration
+    .AddJsonFile("appsettings.json", optional: true, reloadOnChange: true);
+
+builder.Configuration
+    .AddJsonFile($"appsettings.{builder.Environment.EnvironmentName}.json", optional: true, reloadOnChange: true);
+
+Console.WriteLine(builder.Environment.EnvironmentName);
+
+if (builder.Environment.IsDevelopment())
+{
+    builder.Configuration.AddUserSecrets<Program>();
+}
+
+builder.Configuration.AddEnvironmentVariables();
+
+var webAppConfiguration = builder.Configuration.Get<WebAppConfig>();
+
+if (webAppConfiguration == null)
+{
+    throw new InvalidOperationException("WebAppConfiguration section is missing or empty.");
+}
+
+builder.Services.AddSingleton(webAppConfiguration);
+
+
+
+
+var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
+    ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
+
+
+builder.Services.AddDbContext<WebApplicationDbContext>(options =>
+    options.UseSqlServer(connectionString));
+
+
+builder.Services.AddDatabaseDeveloperPageExceptionFilter();
+
+
+builder.Services.AddDefaultIdentity<WebApplicationUser>(options =>
+{
+    options.SignIn.RequireConfirmedAccount = false; 
+})
+.AddEntityFrameworkStores<WebApplicationDbContext>();
+
+
+builder.Services.AddScoped<IWebRepository, WebRepository>();
+
+
+builder.Services.AddRateLimiter(options =>
+{
+    options.OnRejected = async (context, _) =>
+    {
+        context.HttpContext.Response.StatusCode = StatusCodes.Status429TooManyRequests;
+        context.HttpContext.Response.ContentType = "text/html";
+
+        var html = @"
+        <html>
+            <body>
+                <h3>Too many requests(. The page will refresh in 1 minute).</h3>
+                <script>
+                    setTimeout(() => {
+                        window.location.reload();
+                    }, 60000); // 60 seconds
+                </script>
+            </body>
+        </html>";
+
+        await context.HttpContext.Response.WriteAsync(html);
+    };
+
+    options.GlobalLimiter = PartitionedRateLimiter.Create<HttpContext, string>(httpContext =>
+    {
+        if (httpContext.User.Identity?.IsAuthenticated == true)
+        {
+            var userId = httpContext.User.Identity?.Name ?? "unknown";
+            return RateLimitPartition.GetFixedWindowLimiter(
+                partitionKey: $"user:{userId}",
+                factory: _ => new FixedWindowRateLimiterOptions
+                {
+                    PermitLimit = 10, 
+                    Window = TimeSpan.FromMinutes(1),
+                    QueueLimit = 0,
+                    QueueProcessingOrder = QueueProcessingOrder.OldestFirst
+                });
+        }
+        else
+        {
+            var ip = httpContext.Connection.RemoteIpAddress?.ToString() ?? "unknown";
+            return RateLimitPartition.GetFixedWindowLimiter(
+                partitionKey: $"ip:{ip}",
+                factory: _ => new FixedWindowRateLimiterOptions
+                {
+                    PermitLimit = 5, 
+                    Window = TimeSpan.FromMinutes(1),
+                    QueueLimit = 0,
+                    QueueProcessingOrder = QueueProcessingOrder.OldestFirst
+                });
+        }
+    });
+});
+var app = builder.Build();
+
+
+if (app.Environment.IsDevelopment())
+{
+    app.UseMigrationsEndPoint(); 
+}
+else
+{
+    app.UseExceptionHandler("/Home/Error");
+    app.UseHsts(); 
+}
+
+app.UseHttpsRedirection();
+app.UseStaticFiles(); 
+
+app.UseRouting();
+
+app.UseAuthentication();
+app.UseAuthorization();
+app.UseRateLimiter();
+
+app.MapControllerRoute(
+    name: "default",
+    pattern: "{controller=Home}/{action=Index}/{id?}");
+
+app.MapRazorPages();
+
+app.Run();

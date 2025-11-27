@@ -1,0 +1,80 @@
+
+Завдання 1: Налаштування глобального обмеження доступу
+
+ В Program.cs builder.Services.AddControllersWithViews
+Налаштовано глобальний фільтр авторизації
+Всі контролери за замовчуванням вимагають автентифікації
+
+ В HomeController.cs
+ Додано атрибут [AllowAnonymous] для публічних сторінок(IndexAsync,Privacy)
+
+  В Program.cs app.MapRazorPages().AllowAnonymous()
+  Дозволено анонімний доступ до Razor Pages (Login, Register тощо)
+
+
+  Завдання 2: Реалізація політики на основі тверджень 
+
+  Реєстрація політики в Program.cs builder.Services.AddAuthorization
+  втоматичне додавання Claims при реєстрації Register.cshtml.cs
+
+  Захист контролера (ArchiveController.cs)
+
+
+  Завдання 3: Реалізація ресурсної авторизації 
+
+  Створення моделі ресурсу (Material.cs)
+
+  Оновлення контексту
+  Зареєстровано DbSet<Material> в WebApplicationDbContext
+  Створено міграцію
+
+   Створення вимоги (IsAuthorRequirement.cs)
+
+   Реалізація обробника (IsAuthorHandler.cs)
+
+   Реєстрація (Program.cs)
+   builder.Services.AddSingleton<IAuthorizationHandler, IsAuthorHandler>();
+   options.AddPolicy("ResourceOwner", policy =>
+
+   Застосування в контролері (ResourceController.cs
+   public async Task<IActionResult>
+
+   Створено Views:
+   Index.cshtml - список ресурсів
+   Create.cshtml - форма створення
+   Edit.cshtml - форма редагування (доступна тільки автору)
+
+   Завдання 4: Створення кастомної вимоги
+   Створення класу вимоги (MinimumWorkingHoursRequirement.cs
+   еалізація обробника (MinimumWorkingHoursHandler.cs)
+
+   Реєстрація (Program.cs)
+   builder.Services.AddSingleton<IAuthorizationHandler, MinimumWorkingHoursHandler>();
+
+   Захист контролера (PremiumController.cs)
+   [Authorize(Policy = "PremiumContent")]
+
+   Завдання 5: Реалізація складної політики
+
+   Створення вимоги (ForumAccessRequirement.cs)
+   Реалізація обробника з OR логікою (ForumAccessHandler.cs)
+
+   Реєстрація (Program.cs)
+   builder.Services.AddSingleton<IAuthorizationHandler, ForumAccessHandler>();
+   options.AddPolicy("ForumPolicy", policy =>
+
+   Захист контролера (ForumController.cs)
+   [Authorize(Policy = "ForumPolicy")]
+
+    ЗАВДАННЯ 6: Налаштування Identity та сторінок профілю
+
+    Оновлення контексту бази даних
+    public DbSet<Material> Materials { get; set; }
+
+    Налаштування Identity у Program.cs
+    builder.Services.AddDefaultIdentity<WebApplicationUser>(options =>
+
+    Усі інші файли Identity також було перевірено та оновлено для використання WebApplicationUser:
+    Login.cshtml.cs:
+     Register.cshtml.cs:
+     Logout.cshtml.cs:

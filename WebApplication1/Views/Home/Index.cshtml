@@ -1,0 +1,22 @@
+﻿@using Microsoft.AspNetCore.Mvc.Localization
+@inject IViewLocalizer Localizer
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">@Localizer["HeaderTitle"]</h1>
+
+    <div class="alert alert-info">
+        @ViewData["MessageFromController"]
+    </div>
+        
+    <div class="card mt-4">
+        <div class="card-body">
+            <h5>Formats:</h5>
+            <p>Date <strong>@DateTime.Now.ToLongDateString()</strong></p>
+            <p>Currency <strong>@(1000.ToString("C"))</strong></p>
+        </div>
+    </div>
+</div>
